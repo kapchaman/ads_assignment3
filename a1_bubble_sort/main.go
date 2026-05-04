@@ -1,22 +1,3 @@
-// A1 - Bubble Sort
-// Scenario: "Optimizing a legacy script for a library catalog where only a few books are out of place."
-//
-// Pseudocode:
-//   for i = 0 to n-2:
-//       swapped = false
-//       for j = 0 to n-2-i:
-//           if A[j] > A[j+1]: swap them, swapped = true
-//       if not swapped: break   <-- Early Exit
-//
-// Complexity:
-//   Best:    O(n)      - already sorted, 1 pass with no swaps -> early exit
-//   Average: O(n^2)
-//   Worst:   O(n^2)    - reverse sorted
-//   Space:   O(1)      - in-place
-//
-// Why it fits: A library catalog with only a few misplaced books is nearly sorted.
-// Bubble Sort with early exit handles nearly-sorted data in close to O(n).
-
 package main
 
 import "fmt"
@@ -43,7 +24,6 @@ func main() {
 
 		fmt.Printf("  Result: %v\n\n", a)
 
-		// Show only first 3 passes in detail
 		if i+1 == 3 {
 			fmt.Println("  (first 3 passes shown)")
 			fmt.Println()

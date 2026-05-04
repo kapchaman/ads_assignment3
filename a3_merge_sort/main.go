@@ -1,26 +1,3 @@
-// A3 - Merge Sort (Divide & Conquer)
-// Scenario: "Merging huge logs from two different servers into one chronological file."
-//
-// Pseudocode:
-//   mergeSort(A, left, right):
-//     if left >= right: return
-//     mid = (left + right) / 2
-//     mergeSort(A, left, mid)
-//     mergeSort(A, mid+1, right)
-//     merge(A, left, mid, right)
-//
-//   merge(A, left, mid, right):
-//     create L = A[left..mid], R = A[mid+1..right]
-//     compare front of L and R, pick smaller, repeat
-//
-// Complexity:
-//   Time:  O(n log n) for all cases
-//   Space: O(n) - needs temp arrays for merging
-//
-// Why it fits: Each server's log is already sorted by time. Merging two sorted
-// sequences is exactly what Merge Sort does. Stable sort preserves order of
-// same-timestamp entries.
-
 package main
 
 import (
@@ -92,7 +69,7 @@ func main() {
 	fmt.Println()
 	fmt.Println("Sorted:", a)
 
-	// Demonstrate the final merge with pointer movements
+	// final merge with pointer movements
 	fmt.Println()
 	fmt.Println("Final merge demo (two sorted halves):")
 	L := []int{32, 34, 55, 60, 91}

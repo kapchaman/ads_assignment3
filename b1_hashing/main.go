@@ -1,25 +1,3 @@
-// B1 - Hashing (Modulo) with Linear Probing
-// Scenario: "Creating a fast-access cache for a web server's session tokens."
-//
-// Hash function: h(k) = k mod 7
-// Table size:    M = 7
-// Collision:     Linear Probing (try next slot)
-//
-// Pseudocode:
-//   insert(table, key):
-//     index = key % M
-//     while table[index] is occupied:
-//       index = (index + 1) % M
-//     table[index] = key
-//
-// Complexity:
-//   Average: O(1) for insert/search (when load factor < 0.7)
-//   Worst:   O(n) (all keys collide)
-//   Space:   O(M)
-//
-// Why it fits: Web session lookups need to be instant. Hash tables give O(1)
-// average access — perfect for caches.
-
 package main
 
 import "fmt"

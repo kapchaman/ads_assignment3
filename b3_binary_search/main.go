@@ -1,24 +1,3 @@
-// B3 - Binary Search
-// Scenario: "Locating a user ID in a sorted database of 1 million registered users."
-//
-// Pseudocode:
-//   low = 0, high = n-1
-//   while low <= high:
-//     mid = (low + high) / 2
-//     if A[mid] == target: return mid
-//     else if A[mid] < target: low = mid + 1
-//     else: high = mid - 1
-//   return -1
-//
-// Complexity:
-//   Best:    O(1)     - target is at the middle
-//   Average: O(log n)
-//   Worst:   O(log n)
-//   Space:   O(1)
-//
-// Why it fits: A sorted database of 1M users needs at most log2(1,000,000) = ~20
-// comparisons. Linear search would need up to 1,000,000. Huge difference.
-
 package main
 
 import (
